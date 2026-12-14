@@ -1,0 +1,7 @@
+.env
+venv/
+.venv/
+ambiente/
+__pycache__/
+*.pyc
+erro.png
